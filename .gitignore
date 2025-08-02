@@ -1,0 +1,26 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data files
+*.csv
+*.db
+*.txt
+*.wav
+*.flac
+
+# HTML exports
+*.html
+
+# Python files
+*.py
+
+# Config files
+jupyter_notebook_config.py
+
+# Workspace files
+*.jupyterlab-workspace
